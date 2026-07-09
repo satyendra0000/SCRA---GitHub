@@ -1,0 +1,32 @@
+# Ignore virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database (will be created at runtime)
+*.db
+
+# Caches
+.pytest_cache/
+.ruff_cache/
+
+# Environment files (secrets)
+.env
+
+# Gemini agent data
+.gemini/
+.agents/
